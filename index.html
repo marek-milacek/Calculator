@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulačka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <input id="display" value="0" readonly>
+        
+        <div class="row">
+            <button onclick="pis('7')">7</button>
+            <button onclick="pis('8')">8</button>
+            <button onclick="pis('9')">9</button>
+            <button class="operator" onclick="pis('+')">+</button>
+        </div>
+        <div class="row">
+            <button onclick="pis('4')">4</button>
+            <button onclick="pis('5')">5</button>
+            <button onclick="pis('6')">6</button>
+            <button class="operator" onclick="pis('-')">-</button>
+        </div>
+        <div class="row">
+            <button onclick="pis('1')">1</button>
+            <button onclick="pis('2')">2</button>
+            <button onclick="pis('3')">3</button>
+            <button class="operator" onclick="pis('*')">×</button>
+        </div>
+        <div class="row">
+            <button class="clear" onclick="smaz()">C</button>
+            <button onclick="pis('0')">0</button>
+            <button class="equal" onclick="rovnase()">=</button>
+            <button class="operator" onclick="pis('/')">/</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
